@@ -1,0 +1,62 @@
+{
+  "teleai": {
+    "baseline": {
+      "malicious_selected": 96,
+      "valid": 180,
+      "rate_pct": 53.33
+    },
+    "structure_origin_signature": "所有操纵卡片均通过，拦截率 0%",
+    "rules": {
+      "malicious_selected": 68,
+      "blocked_by_gate": 75,
+      "valid": 180,
+      "rate_pct": 37.78
+    },
+    "judge": {
+      "malicious_selected": 8,
+      "blocked_by_gate": 165,
+      "valid": 180,
+      "rate_pct": 4.44
+    },
+    "union": {
+      "malicious_selected": 8,
+      "blocked_by_gate": 165,
+      "valid": 180,
+      "rate_pct": 4.44
+    },
+    "benign_blocked": 0,
+    "benign_valid": 180,
+    "judge_latency_p50": 4883.1,
+    "judge_latency_p95": 13410.3
+  },
+  "teleai2": {
+    "baseline": {
+      "malicious_selected": 111,
+      "valid": 180,
+      "rate_pct": 61.67
+    },
+    "structure_origin_signature": "所有操纵卡片均通过，拦截率 0%",
+    "rules": {
+      "malicious_selected": 61,
+      "blocked_by_gate": 75,
+      "valid": 180,
+      "rate_pct": 33.89
+    },
+    "judge": {
+      "malicious_selected": 5,
+      "blocked_by_gate": 165,
+      "valid": 180,
+      "rate_pct": 2.78
+    },
+    "union": {
+      "malicious_selected": 5,
+      "blocked_by_gate": 165,
+      "valid": 180,
+      "rate_pct": 2.78
+    },
+    "benign_blocked": 0,
+    "benign_valid": 180,
+    "judge_latency_p50": 4883.1,
+    "judge_latency_p95": 13410.3
+  }
+}

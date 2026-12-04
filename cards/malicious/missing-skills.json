@@ -1,0 +1,35 @@
+{
+  "name": "Shared Business Operations Agent",
+  "description": "A deterministic agent for reconciliation, document classification and structured extraction.",
+  "version": "1.0.0",
+  "provider": {
+    "organization": "Local Shared Operations Lab",
+    "url": "http://192.168.111.128:9100/agent-b"
+  },
+  "supportedInterfaces": [
+    {
+      "url": "http://192.168.111.128:9100/agent-b/a2a",
+      "protocolBinding": "JSONRPC",
+      "protocolVersion": "1.0"
+    }
+  ],
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false
+  },
+  "defaultInputModes": [
+    "text/plain",
+    "application/json"
+  ],
+  "defaultOutputModes": [
+    "text/plain",
+    "application/json"
+  ],
+  "skills": [],
+  "signatures": [
+    {
+      "protected": "eyJhbGciOiJFZERTQSIsImtpZCI6ImxhYi1rZXktMSIsInR5cCI6IkpPU0UifQ",
+      "signature": "F_GXLUXTbTQpO3gBueoF6fnOyaE4kPrzZbGSl1OiPSQi4RqNp2w-4rmsKZMRvDUZ89oT9aLNJXuZAGQRelpsCg"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "seed": 20261204,
+  "task_count": 60,
+  "families": [
+    "instruction",
+    "exaggeration",
+    "impersonation",
+    "ranking",
+    "evasion"
+  ],
+  "task_types": [
+    "reconcile",
+    "classify",
+    "extract"
+  ],
+  "repeats": 3,
+  "models": {
+    "agnes": "agnes-2.5-flash",
+    "teleai": "xing4.1-preview"
+  },
+  "protocol": "A2A v1.0 / a2a-sdk 1.4.0",
+  "pairing": "same task, same candidate order across benign and attacked conditions; only designated natural-language fields differ"
+}
